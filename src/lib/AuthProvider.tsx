@@ -44,7 +44,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [refreshSession]);
 
   const signOut = useCallback(async () => {
-    await nhost.auth.signOut();
+    await nhost.auth.signOut({all : false});
     refreshSession();
   }, [refreshSession]);
 

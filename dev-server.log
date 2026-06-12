@@ -1,0 +1,5 @@
+
+> speech-to-text-live-test@0.1.0 dev
+> node server/index.mjs
+
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }

@@ -1,0 +1,4 @@
+
+> speech-to-text-live-test@0.1.0 preview
+> node server/index.mjs --production
+

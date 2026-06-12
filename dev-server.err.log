@@ -1,0 +1,14 @@
+[31mfailed to load config from C:\Users\kajal\Downloads\speechTotext\vite.config.ts[39m
+C:\Users\kajal\Downloads\speechTotext\node_modules\esbuild\lib\main.js:968
+      if (error) return callback(new Error(error), null);
+                                 ^
+
+Error: The service was stopped
+    at C:\Users\kajal\Downloads\speechTotext\node_modules\esbuild\lib\main.js:968:34
+    at responseCallbacks.<computed> (C:\Users\kajal\Downloads\speechTotext\node_modules\esbuild\lib\main.js:622:9)
+    at Socket.afterClose (C:\Users\kajal\Downloads\speechTotext\node_modules\esbuild\lib\main.js:613:28)
+    at Socket.emit (node:events:530:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+Node.js v22.11.0
